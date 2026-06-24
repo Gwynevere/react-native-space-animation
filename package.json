@@ -27,7 +27,7 @@
     "react-native-size-matters": "0.2.1"
   },
   "devDependencies": {
-    "@babel/core": "7.5.0",
+    "@babel/core": "7.29.6",
     "@babel/runtime": "7.5.0",
     "@react-native-community/eslint-config": "0.0.3",
     "babel-jest": "24.1.0",
